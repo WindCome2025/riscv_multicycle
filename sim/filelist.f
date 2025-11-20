@@ -1,0 +1,15 @@
+../rtl/basic/and32.v
+../rtl/basic/imm_extend.v
+../rtl/basic/or32.v
+../rtl/basic/mux2.v
+../rtl/basic/mux3.v
+../rtl/alu/fulladder1.v
+../rtl/alu/adder32_ripple.v
+../rtl/alu/alu.v
+../rtl/control/instr_decoder.v
+../rtl/control/alu_decoder.v
+../rtl/control/main_decoder.v
+../rtl/register_file/regfile.v
+../rtl/memory/unified_mem.v
+../rtl/cpu/cpu.v
+../sim/cpu/tb_cpu.v

@@ -1,0 +1,17 @@
+{
+"cSpell.words": [
+    "Dumpfile",
+    "Verilog"
+],
+"verilog.linting.linter": "verilator",
+"verilog.linting.verilator.runAtFileLocation": true,
+"verilog.linting.verilator.includePath": [
+    "/home/qiaozhang/MyProgram/Verilog/riscv_multicycle/rtl/basic/",
+    "/home/qiaozhang/MyProgram/Verilog/riscv_multicycle/rtl/alu/",
+    "/home/qiaozhang/MyProgram/Verilog/riscv_multicycle/rtl/memory/",
+    "/home/qiaozhang/MyProgram/Verilog/riscv_multicycle/rtl/control/",
+    "/home/qiaozhang/MyProgram/Verilog/riscv_multicycle/rtl/register_file/",
+    "/home/qiaozhang/MyProgram/Verilog/riscv_multicycle/rtl/cpu/"
+],
+"verilog.linting.verilator.arguments": "-Wno-UNOPTFLAT",
+}
